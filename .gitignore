@@ -1,0 +1,12 @@
+# Local and build artifacts
+.env
+.env.*
+!.env.example
+*.log
+/bin/
+/dist/
+/vendor/
+.DS_Store
+Thumbs.db
+
+/private/
